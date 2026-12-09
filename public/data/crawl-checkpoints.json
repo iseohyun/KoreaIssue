@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-08T02:25:28.880Z",
+  "updatedAt": "2026-12-09T01:20:39.782Z",
   "description": "채널별 어제(D-1)부터 과거 날짜 역방향 순차 수집 범위(completedRanges) 및 비정상 종료 복구 커서(inProgress) DB",
   "retentionDays": 30,
   "channels": {
@@ -11,17 +11,17 @@
       "category": "종합일간지",
       "completedRanges": [
         {
-          "from": "2026-09-26",
-          "to": "2026-12-08"
+          "from": "2026-09-25",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 5550,
-      "rawBytesOnDisk": 25441891,
-      "lastCrawledAt": "2026-12-07T23:42:23.929Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-26",
-      "lastDateItemCount": 62
+      "totalCollectedCount": 5685,
+      "rawBytesOnDisk": 26086047,
+      "lastCrawledAt": "2026-12-08T21:49:44.451Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-25",
+      "lastDateItemCount": 71
     },
     "press-joongang": {
       "channelId": "press-joongang",
@@ -30,17 +30,17 @@
       "category": "종합일간지",
       "completedRanges": [
         {
-          "from": "2026-09-26",
-          "to": "2026-12-08"
+          "from": "2026-09-25",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 5626,
-      "rawBytesOnDisk": 23651610,
-      "lastCrawledAt": "2026-12-07T23:49:55.316Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-26",
-      "lastDateItemCount": 64
+      "totalCollectedCount": 5766,
+      "rawBytesOnDisk": 24267347,
+      "lastCrawledAt": "2026-12-08T21:57:03.980Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-25",
+      "lastDateItemCount": 68
     },
     "press-donga": {
       "channelId": "press-donga",
@@ -49,17 +49,17 @@
       "category": "종합일간지",
       "completedRanges": [
         {
-          "from": "2026-09-26",
-          "to": "2026-12-08"
+          "from": "2026-09-25",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 5609,
-      "rawBytesOnDisk": 24198384,
-      "lastCrawledAt": "2026-12-07T23:54:54.286Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-26",
-      "lastDateItemCount": 49
+      "totalCollectedCount": 5729,
+      "rawBytesOnDisk": 24705910,
+      "lastCrawledAt": "2026-12-08T22:03:45.229Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-25",
+      "lastDateItemCount": 45
     },
     "press-hani": {
       "channelId": "press-hani",
@@ -68,17 +68,17 @@
       "category": "종합일간지",
       "completedRanges": [
         {
-          "from": "2026-09-26",
-          "to": "2026-12-08"
+          "from": "2026-09-25",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 4591,
-      "rawBytesOnDisk": 21004865,
-      "lastCrawledAt": "2026-12-07T23:57:09.914Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-26",
-      "lastDateItemCount": 47
+      "totalCollectedCount": 4661,
+      "rawBytesOnDisk": 21360915,
+      "lastCrawledAt": "2026-12-08T22:07:21.925Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-25",
+      "lastDateItemCount": 50
     },
     "press-khan": {
       "channelId": "press-khan",
@@ -87,16 +87,16 @@
       "category": "종합일간지",
       "completedRanges": [
         {
-          "from": "2026-09-26",
-          "to": "2026-12-08"
+          "from": "2026-09-25",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 4953,
-      "rawBytesOnDisk": 21480330,
-      "lastCrawledAt": "2026-12-08T00:01:13.346Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-26",
+      "totalCollectedCount": 5026,
+      "rawBytesOnDisk": 21825624,
+      "lastCrawledAt": "2026-12-08T22:10:51.386Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-25",
       "lastDateItemCount": 53
     },
     "press-hankook": {
@@ -106,16 +106,16 @@
       "category": "종합일간지",
       "completedRanges": [
         {
-          "from": "2026-09-26",
-          "to": "2026-12-08"
+          "from": "2026-09-25",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 4684,
-      "rawBytesOnDisk": 19576285,
-      "lastCrawledAt": "2026-12-08T00:06:47.684Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-26",
+      "totalCollectedCount": 4764,
+      "rawBytesOnDisk": 19910178,
+      "lastCrawledAt": "2026-12-08T22:16:56.117Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-25",
       "lastDateItemCount": 53
     },
     "press-seoul": {
@@ -125,17 +125,17 @@
       "category": "종합일간지",
       "completedRanges": [
         {
-          "from": "2026-09-26",
-          "to": "2026-12-08"
+          "from": "2026-09-25",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 5457,
-      "rawBytesOnDisk": 23138044,
-      "lastCrawledAt": "2026-12-08T00:15:11.303Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-26",
-      "lastDateItemCount": 73
+      "totalCollectedCount": 5598,
+      "rawBytesOnDisk": 23758528,
+      "lastCrawledAt": "2026-12-08T22:25:43.716Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-25",
+      "lastDateItemCount": 76
     },
     "press-kmib": {
       "channelId": "press-kmib",
@@ -144,17 +144,17 @@
       "category": "종합일간지",
       "completedRanges": [
         {
-          "from": "2026-09-26",
-          "to": "2026-12-08"
+          "from": "2026-09-25",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 5218,
-      "rawBytesOnDisk": 21333002,
-      "lastCrawledAt": "2026-12-08T00:22:14.544Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-26",
-      "lastDateItemCount": 52
+      "totalCollectedCount": 5324,
+      "rawBytesOnDisk": 21819766,
+      "lastCrawledAt": "2026-12-08T22:30:30.189Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-25",
+      "lastDateItemCount": 62
     },
     "press-segye": {
       "channelId": "press-segye",
@@ -163,17 +163,17 @@
       "category": "종합일간지",
       "completedRanges": [
         {
-          "from": "2026-09-27",
-          "to": "2026-12-08"
+          "from": "2026-09-26",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 5348,
-      "rawBytesOnDisk": 23979988,
-      "lastCrawledAt": "2026-12-08T00:28:05.355Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-27",
-      "lastDateItemCount": 80
+      "totalCollectedCount": 5458,
+      "rawBytesOnDisk": 24530061,
+      "lastCrawledAt": "2026-12-08T22:36:47.925Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-26",
+      "lastDateItemCount": 66
     },
     "press-munhwa": {
       "channelId": "press-munhwa",
@@ -182,17 +182,17 @@
       "category": "종합일간지",
       "completedRanges": [
         {
-          "from": "2026-09-26",
-          "to": "2026-12-08"
+          "from": "2026-09-25",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 5249,
-      "rawBytesOnDisk": 19256280,
-      "lastCrawledAt": "2026-12-08T00:33:50.060Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-26",
-      "lastDateItemCount": 61
+      "totalCollectedCount": 5340,
+      "rawBytesOnDisk": 19573617,
+      "lastCrawledAt": "2026-12-08T22:41:31.963Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-25",
+      "lastDateItemCount": 66
     },
     "yt-kbs": {
       "channelId": "yt-kbs",
@@ -201,17 +201,17 @@
       "category": "지상파",
       "completedRanges": [
         {
-          "from": "2026-09-26",
-          "to": "2026-12-08"
+          "from": "2026-09-25",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 4002,
-      "rawBytesOnDisk": 10712635,
-      "lastCrawledAt": "2026-12-08T00:39:46.727Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-26",
-      "lastDateItemCount": 36
+      "totalCollectedCount": 4101,
+      "rawBytesOnDisk": 11002745,
+      "lastCrawledAt": "2026-12-08T22:46:00.645Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-25",
+      "lastDateItemCount": 39
     },
     "yt-mbc": {
       "channelId": "yt-mbc",
@@ -220,17 +220,17 @@
       "category": "지상파",
       "completedRanges": [
         {
-          "from": "2026-09-26",
-          "to": "2026-12-08"
+          "from": "2026-09-25",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 3937,
-      "rawBytesOnDisk": 11727102,
-      "lastCrawledAt": "2026-12-08T00:43:49.998Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-26",
-      "lastDateItemCount": 50
+      "totalCollectedCount": 4021,
+      "rawBytesOnDisk": 11953684,
+      "lastCrawledAt": "2026-12-08T22:50:46.595Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-25",
+      "lastDateItemCount": 49
     },
     "yt-sbs": {
       "channelId": "yt-sbs",
@@ -239,17 +239,17 @@
       "category": "지상파",
       "completedRanges": [
         {
-          "from": "2026-09-26",
-          "to": "2026-12-08"
+          "from": "2026-09-25",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 3514,
-      "rawBytesOnDisk": 12310048,
-      "lastCrawledAt": "2026-12-08T00:49:08.380Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-26",
-      "lastDateItemCount": 38
+      "totalCollectedCount": 3630,
+      "rawBytesOnDisk": 12705291,
+      "lastCrawledAt": "2026-12-08T22:53:59.304Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-25",
+      "lastDateItemCount": 47
     },
     "yt-jtbc": {
       "channelId": "yt-jtbc",
@@ -258,17 +258,17 @@
       "category": "종편",
       "completedRanges": [
         {
-          "from": "2026-09-26",
-          "to": "2026-12-08"
+          "from": "2026-09-25",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 3131,
-      "rawBytesOnDisk": 10117668,
-      "lastCrawledAt": "2026-12-08T00:52:58.714Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-26",
-      "lastDateItemCount": 32
+      "totalCollectedCount": 3209,
+      "rawBytesOnDisk": 10348992,
+      "lastCrawledAt": "2026-12-08T22:56:35.088Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-25",
+      "lastDateItemCount": 47
     },
     "yt-tvchosun": {
       "channelId": "yt-tvchosun",
@@ -277,17 +277,17 @@
       "category": "종편",
       "completedRanges": [
         {
-          "from": "2026-09-26",
-          "to": "2026-12-08"
+          "from": "2026-09-25",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 3881,
-      "rawBytesOnDisk": 11836470,
-      "lastCrawledAt": "2026-12-08T00:57:07.700Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-26",
-      "lastDateItemCount": 45
+      "totalCollectedCount": 3953,
+      "rawBytesOnDisk": 12086845,
+      "lastCrawledAt": "2026-12-08T22:59:23.049Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-25",
+      "lastDateItemCount": 48
     },
     "yt-channela": {
       "channelId": "yt-channela",
@@ -296,17 +296,17 @@
       "category": "종편",
       "completedRanges": [
         {
-          "from": "2026-09-26",
-          "to": "2026-12-08"
+          "from": "2026-09-25",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 3624,
-      "rawBytesOnDisk": 10161984,
-      "lastCrawledAt": "2026-12-08T01:00:34.381Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-26",
-      "lastDateItemCount": 43
+      "totalCollectedCount": 3697,
+      "rawBytesOnDisk": 10378978,
+      "lastCrawledAt": "2026-12-08T23:02:11.462Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-25",
+      "lastDateItemCount": 49
     },
     "yt-mbn": {
       "channelId": "yt-mbn",
@@ -315,17 +315,17 @@
       "category": "종편",
       "completedRanges": [
         {
-          "from": "2026-09-26",
-          "to": "2026-12-08"
+          "from": "2026-09-25",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 3415,
-      "rawBytesOnDisk": 11055415,
-      "lastCrawledAt": "2026-12-08T01:03:39.097Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-26",
-      "lastDateItemCount": 47
+      "totalCollectedCount": 3487,
+      "rawBytesOnDisk": 11299300,
+      "lastCrawledAt": "2026-12-08T23:05:13.357Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-25",
+      "lastDateItemCount": 44
     },
     "yt-ytn": {
       "channelId": "yt-ytn",
@@ -334,17 +334,17 @@
       "category": "보도전문",
       "completedRanges": [
         {
-          "from": "2026-09-26",
-          "to": "2026-12-08"
+          "from": "2026-09-25",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 4396,
-      "rawBytesOnDisk": 15109835,
-      "lastCrawledAt": "2026-12-08T01:07:48.675Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-26",
-      "lastDateItemCount": 47
+      "totalCollectedCount": 4506,
+      "rawBytesOnDisk": 15518313,
+      "lastCrawledAt": "2026-12-08T23:08:59.629Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-25",
+      "lastDateItemCount": 50
     },
     "yt-yonhaptv": {
       "channelId": "yt-yonhaptv",
@@ -353,27 +353,27 @@
       "category": "보도전문",
       "completedRanges": [
         {
-          "from": "2026-09-26",
-          "to": "2026-12-08"
+          "from": "2026-09-25",
+          "to": "2026-12-09"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 3960,
-      "rawBytesOnDisk": 11579532,
-      "lastCrawledAt": "2026-12-08T01:13:20.686Z",
-      "lastProcessedAt": "2026-12-08T02:25:28.879Z",
-      "lastCompletedDate": "2026-09-26",
-      "lastDateItemCount": 32
+      "totalCollectedCount": 4065,
+      "rawBytesOnDisk": 11906060,
+      "lastCrawledAt": "2026-12-08T23:13:07.907Z",
+      "lastProcessedAt": "2026-12-09T01:20:39.782Z",
+      "lastCompletedDate": "2026-09-25",
+      "lastDateItemCount": 45
     }
   },
   "storageSummary": {
     "totalChannels": 19,
-    "totalArticlesAndVideos": 86145,
-    "rawFilesCount": 1405,
-    "rawDiskBytes": 327671368,
-    "rawDiskKB": 319991.57,
-    "rawDiskMB": 312.492,
-    "oldestRawDate": "2026-09-26",
-    "newestRawDate": "2026-12-08"
+    "totalArticlesAndVideos": 88020,
+    "rawFilesCount": 1443,
+    "rawDiskBytes": 335038201,
+    "rawDiskKB": 327185.74,
+    "rawDiskMB": 319.517,
+    "oldestRawDate": "2026-09-25",
+    "newestRawDate": "2026-12-09"
   }
 }
