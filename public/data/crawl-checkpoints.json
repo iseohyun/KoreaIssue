@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-14T07:06:02.654Z",
+  "updatedAt": "2026-12-16T10:19:20.488Z",
   "description": "채널별 어제(D-1)부터 과거 날짜 역방향 순차 수집 범위(completedRanges) 및 비정상 종료 복구 커서(inProgress) DB",
   "retentionDays": 30,
   "channels": {
@@ -12,16 +12,16 @@
       "completedRanges": [
         {
           "from": "2026-09-21",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 6358,
-      "rawBytesOnDisk": 29310882,
-      "lastCrawledAt": "2026-12-14T01:41:52.483Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-21",
-      "lastDateItemCount": 77
+      "totalCollectedCount": 6514,
+      "rawBytesOnDisk": 30045461,
+      "lastCrawledAt": "2026-12-16T04:45:37.096Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
+      "lastDateItemCount": 81
     },
     "press-joongang": {
       "channelId": "press-joongang",
@@ -31,16 +31,16 @@
       "completedRanges": [
         {
           "from": "2026-09-21",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 6403,
-      "rawBytesOnDisk": 27081948,
-      "lastCrawledAt": "2026-12-14T01:53:09.064Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-21",
-      "lastDateItemCount": 62
+      "totalCollectedCount": 6554,
+      "rawBytesOnDisk": 27712473,
+      "lastCrawledAt": "2026-12-16T04:53:32.935Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
+      "lastDateItemCount": 70
     },
     "press-donga": {
       "channelId": "press-donga",
@@ -50,16 +50,16 @@
       "completedRanges": [
         {
           "from": "2026-09-21",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 6386,
-      "rawBytesOnDisk": 27608684,
-      "lastCrawledAt": "2026-12-14T02:02:03.551Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-21",
-      "lastDateItemCount": 71
+      "totalCollectedCount": 6532,
+      "rawBytesOnDisk": 28226761,
+      "lastCrawledAt": "2026-12-16T05:01:24.678Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
+      "lastDateItemCount": 79
     },
     "press-hani": {
       "channelId": "press-hani",
@@ -69,16 +69,16 @@
       "completedRanges": [
         {
           "from": "2026-09-21",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 5188,
-      "rawBytesOnDisk": 23834679,
-      "lastCrawledAt": "2026-12-14T02:11:20.895Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-21",
-      "lastDateItemCount": 53
+      "totalCollectedCount": 5332,
+      "rawBytesOnDisk": 24448456,
+      "lastCrawledAt": "2026-12-16T05:08:12.563Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
+      "lastDateItemCount": 80
     },
     "press-khan": {
       "channelId": "press-khan",
@@ -88,16 +88,16 @@
       "completedRanges": [
         {
           "from": "2026-09-21",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 5593,
-      "rawBytesOnDisk": 24358472,
-      "lastCrawledAt": "2026-12-14T02:19:41.338Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-21",
-      "lastDateItemCount": 67
+      "totalCollectedCount": 5740,
+      "rawBytesOnDisk": 25018487,
+      "lastCrawledAt": "2026-12-16T05:14:08.693Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
+      "lastDateItemCount": 76
     },
     "press-hankook": {
       "channelId": "press-hankook",
@@ -107,16 +107,16 @@
       "completedRanges": [
         {
           "from": "2026-09-21",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 5334,
-      "rawBytesOnDisk": 22424909,
-      "lastCrawledAt": "2026-12-14T02:30:16.836Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-21",
-      "lastDateItemCount": 61
+      "totalCollectedCount": 5479,
+      "rawBytesOnDisk": 23013808,
+      "lastCrawledAt": "2026-12-16T05:20:59.233Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
+      "lastDateItemCount": 72
     },
     "press-seoul": {
       "channelId": "press-seoul",
@@ -126,16 +126,16 @@
       "completedRanges": [
         {
           "from": "2026-09-21",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 6199,
-      "rawBytesOnDisk": 26320964,
-      "lastCrawledAt": "2026-12-14T02:42:08.422Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-21",
-      "lastDateItemCount": 68
+      "totalCollectedCount": 6352,
+      "rawBytesOnDisk": 26939846,
+      "lastCrawledAt": "2026-12-16T05:27:19.462Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
+      "lastDateItemCount": 76
     },
     "press-kmib": {
       "channelId": "press-kmib",
@@ -145,15 +145,15 @@
       "completedRanges": [
         {
           "from": "2026-09-21",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 5948,
-      "rawBytesOnDisk": 24330134,
-      "lastCrawledAt": "2026-12-14T02:54:06.374Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-21",
+      "totalCollectedCount": 6099,
+      "rawBytesOnDisk": 24958172,
+      "lastCrawledAt": "2026-12-16T05:33:22.565Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
       "lastDateItemCount": 76
     },
     "press-segye": {
@@ -164,16 +164,16 @@
       "completedRanges": [
         {
           "from": "2026-09-22",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 6125,
-      "rawBytesOnDisk": 27623620,
-      "lastCrawledAt": "2026-12-14T03:04:23.193Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-22",
-      "lastDateItemCount": 54
+      "totalCollectedCount": 6267,
+      "rawBytesOnDisk": 28271177,
+      "lastCrawledAt": "2026-12-16T05:41:45.557Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
+      "lastDateItemCount": 77
     },
     "press-munhwa": {
       "channelId": "press-munhwa",
@@ -183,16 +183,16 @@
       "completedRanges": [
         {
           "from": "2026-09-21",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 5916,
-      "rawBytesOnDisk": 21694919,
-      "lastCrawledAt": "2026-12-14T03:17:37.022Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-21",
-      "lastDateItemCount": 54
+      "totalCollectedCount": 6042,
+      "rawBytesOnDisk": 22140390,
+      "lastCrawledAt": "2026-12-16T05:51:50.369Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
+      "lastDateItemCount": 70
     },
     "yt-kbs": {
       "channelId": "yt-kbs",
@@ -202,16 +202,16 @@
       "completedRanges": [
         {
           "from": "2026-09-21",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 4590,
-      "rawBytesOnDisk": 12361437,
-      "lastCrawledAt": "2026-12-14T03:23:06.961Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-21",
-      "lastDateItemCount": 44
+      "totalCollectedCount": 4687,
+      "rawBytesOnDisk": 12622324,
+      "lastCrawledAt": "2026-12-16T05:55:57.558Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
+      "lastDateItemCount": 48
     },
     "yt-mbc": {
       "channelId": "yt-mbc",
@@ -221,16 +221,16 @@
       "completedRanges": [
         {
           "from": "2026-09-21",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 4486,
-      "rawBytesOnDisk": 13313728,
-      "lastCrawledAt": "2026-12-14T03:30:03.051Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-21",
-      "lastDateItemCount": 40
+      "totalCollectedCount": 4582,
+      "rawBytesOnDisk": 13613653,
+      "lastCrawledAt": "2026-12-16T06:00:30.521Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
+      "lastDateItemCount": 43
     },
     "yt-sbs": {
       "channelId": "yt-sbs",
@@ -240,16 +240,16 @@
       "completedRanges": [
         {
           "from": "2026-09-21",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 4063,
-      "rawBytesOnDisk": 14252345,
-      "lastCrawledAt": "2026-12-14T03:36:05.264Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-21",
-      "lastDateItemCount": 42
+      "totalCollectedCount": 4146,
+      "rawBytesOnDisk": 14543142,
+      "lastCrawledAt": "2026-12-16T06:05:51.870Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
+      "lastDateItemCount": 43
     },
     "yt-jtbc": {
       "channelId": "yt-jtbc",
@@ -259,16 +259,16 @@
       "completedRanges": [
         {
           "from": "2026-09-21",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 3610,
-      "rawBytesOnDisk": 11614424,
-      "lastCrawledAt": "2026-12-14T03:41:43.919Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-21",
-      "lastDateItemCount": 43
+      "totalCollectedCount": 3702,
+      "rawBytesOnDisk": 11893494,
+      "lastCrawledAt": "2026-12-16T06:10:36.783Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
+      "lastDateItemCount": 40
     },
     "yt-tvchosun": {
       "channelId": "yt-tvchosun",
@@ -278,16 +278,16 @@
       "completedRanges": [
         {
           "from": "2026-09-21",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 4422,
-      "rawBytesOnDisk": 13575594,
-      "lastCrawledAt": "2026-12-14T03:47:28.028Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-21",
-      "lastDateItemCount": 41
+      "totalCollectedCount": 4512,
+      "rawBytesOnDisk": 13843033,
+      "lastCrawledAt": "2026-12-16T06:17:00.756Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
+      "lastDateItemCount": 36
     },
     "yt-channela": {
       "channelId": "yt-channela",
@@ -297,16 +297,16 @@
       "completedRanges": [
         {
           "from": "2026-09-21",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 4098,
-      "rawBytesOnDisk": 11560530,
-      "lastCrawledAt": "2026-12-14T03:52:39.259Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-21",
-      "lastDateItemCount": 36
+      "totalCollectedCount": 4176,
+      "rawBytesOnDisk": 11801174,
+      "lastCrawledAt": "2026-12-16T06:24:46.011Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
+      "lastDateItemCount": 45
     },
     "yt-mbn": {
       "channelId": "yt-mbn",
@@ -316,16 +316,16 @@
       "completedRanges": [
         {
           "from": "2026-09-21",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 3863,
-      "rawBytesOnDisk": 12559044,
-      "lastCrawledAt": "2026-12-14T03:59:55.359Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-21",
-      "lastDateItemCount": 29
+      "totalCollectedCount": 3949,
+      "rawBytesOnDisk": 12848292,
+      "lastCrawledAt": "2026-12-16T06:30:03.688Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
+      "lastDateItemCount": 41
     },
     "yt-ytn": {
       "channelId": "yt-ytn",
@@ -335,16 +335,16 @@
       "completedRanges": [
         {
           "from": "2026-09-21",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 5021,
-      "rawBytesOnDisk": 17378548,
-      "lastCrawledAt": "2026-12-14T04:06:18.855Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-21",
-      "lastDateItemCount": 37
+      "totalCollectedCount": 5106,
+      "rawBytesOnDisk": 17649761,
+      "lastCrawledAt": "2026-12-16T06:35:11.132Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
+      "lastDateItemCount": 41
     },
     "yt-yonhaptv": {
       "channelId": "yt-yonhaptv",
@@ -354,26 +354,26 @@
       "completedRanges": [
         {
           "from": "2026-09-21",
-          "to": "2026-12-14"
+          "to": "2026-12-16"
         }
       ],
       "inProgress": null,
-      "totalCollectedCount": 4541,
-      "rawBytesOnDisk": 13337048,
-      "lastCrawledAt": "2026-12-14T04:13:47.981Z",
-      "lastProcessedAt": "2026-12-14T07:06:02.654Z",
-      "lastCompletedDate": "2026-09-21",
-      "lastDateItemCount": 36
+      "totalCollectedCount": 4625,
+      "rawBytesOnDisk": 13597217,
+      "lastCrawledAt": "2026-12-16T06:39:56.617Z",
+      "lastProcessedAt": "2026-12-16T10:19:20.488Z",
+      "lastCompletedDate": "2026-12-15",
+      "lastDateItemCount": 42
     }
   },
   "storageSummary": {
     "totalChannels": 19,
-    "totalArticlesAndVideos": 98144,
-    "rawFilesCount": 1614,
-    "rawDiskBytes": 374541909,
-    "rawDiskKB": 365763.58,
-    "rawDiskMB": 357.191,
+    "totalArticlesAndVideos": 100396,
+    "rawFilesCount": 1652,
+    "rawDiskBytes": 383187121,
+    "rawDiskKB": 374206.17,
+    "rawDiskMB": 365.436,
     "oldestRawDate": "2026-09-21",
-    "newestRawDate": "2026-12-14"
+    "newestRawDate": "2026-12-16"
   }
 }
